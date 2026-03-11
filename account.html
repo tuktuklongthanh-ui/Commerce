@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Account - IVS Commerce</title>
+    <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="index.html" aria-label="IVS Commerce">
+          <img class="brand-logo" src="images/logo/logo.svg" alt="" />
+          <span class="brand-name">IVS Commerce</span>
+        </a>
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Products</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link active" href="account.html">Account</a>
+          <a class="nav-link cart-link" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="container nav-mobile" data-nav-mobile>
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link active" href="account.html">Account</a>
+        <a class="nav-link cart-link" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="page-head">
+          <h1>Account</h1>
+          <p class="muted">Sign in to place orders, pay, track purchase history, and request returns.</p>
+        </div>
+
+        <div class="account-grid">
+          <section class="card">
+            <div data-auth-signed-out>
+              <h2 class="h3">Sign in</h2>
+              <form class="auth" data-auth-form>
+                <label class="field">
+                  <span class="field-label">Email</span>
+                  <input name="email" type="email" autocomplete="email" required />
+                </label>
+                <label class="field">
+                  <span class="field-label">Password</span>
+                  <input name="password" type="password" autocomplete="current-password" required />
+                </label>
+                <button class="btn primary full" type="submit">Sign in</button>
+                <div class="muted small">Demo mode: any email/password pair creates a local session.</div>
+              </form>
+            </div>
+
+            <div class="stack" data-auth-signed-in hidden>
+              <div>
+                <h2 class="h3">Signed in</h2>
+                <p class="muted" data-account-greeting></p>
+              </div>
+              <div class="info-stack">
+                <div class="info-row">
+                  <span class="muted">Email</span>
+                  <span data-account-email></span>
+                </div>
+                <div class="info-row">
+                  <span class="muted">Saved phone</span>
+                  <span data-account-phone>Not set</span>
+                </div>
+                <div class="info-row">
+                  <span class="muted">Default address</span>
+                  <span data-account-address>Not set</span>
+                </div>
+              </div>
+              <button class="btn ghost" type="button" data-signout-btn>Sign out</button>
+            </div>
+          </section>
+
+          <aside class="card">
+            <h2 class="h3">Overview</h2>
+            <p class="muted" data-account-summary-text>
+              Sign in to unlock checkout, payment tracking, return requests, and order history.
+            </p>
+            <div class="stats-grid" data-account-stats></div>
+            <div class="inline-actions">
+              <a class="btn ghost" href="products.html">Shop products</a>
+              <a class="btn ghost" href="cart.html">Open cart</a>
+            </div>
+          </aside>
+        </div>
+
+        <section class="card order-history-panel">
+          <div class="section-head compact">
+            <h2>Order history</h2>
+            <p>Recent purchases, payment status, and return requests for the current account.</p>
+          </div>
+          <div class="order-list" data-order-history></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom">
+        <div class="muted">© 2026 IVS Commerce.</div>
+      </div>
+    </footer>
+  </body>
+</html>
+

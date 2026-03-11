@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact - IVS Commerce</title>
+    <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="index.html" aria-label="IVS Commerce">
+          <img class="brand-logo" src="images/logo/logo.svg" alt="" />
+          <span class="brand-name">IVS Commerce</span>
+        </a>
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Products</a>
+          <a class="nav-link active" href="contact.html">Contact</a>
+          <a class="nav-link" href="account.html">Account</a>
+          <a class="nav-link cart-link" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="container nav-mobile" data-nav-mobile>
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+        <a class="nav-link" href="account.html">Account</a>
+        <a class="nav-link cart-link" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="page-head">
+          <h1>Contact</h1>
+          <p class="muted">Send a question or feedback. Demo form (no submission).</p>
+        </div>
+
+        <div class="contact-grid">
+          <section class="card">
+            <h2 class="h3">Send a message</h2>
+            <form class="contact" data-contact-form>
+              <label class="field">
+                <span class="field-label">Full name</span>
+                <input name="name" autocomplete="name" required />
+              </label>
+              <label class="field">
+                <span class="field-label">Email</span>
+                <input name="email" type="email" autocomplete="email" required />
+              </label>
+              <label class="field">
+                <span class="field-label">Message</span>
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+              <button class="btn primary" type="submit">Send</button>
+              <div class="muted small">For a real site, connect this to your backend or email provider.</div>
+            </form>
+          </section>
+
+          <aside class="card">
+            <h2 class="h3">Info</h2>
+            <div class="info-row">
+              <div class="muted">Email</div>
+              <div>support@ivscommerce.local</div>
+            </div>
+            <div class="info-row">
+              <div class="muted">Phone</div>
+              <div>(555) 010-0000</div>
+            </div>
+            <div class="info-row">
+              <div class="muted">Hours</div>
+              <div>9:00 AM – 5:00 PM (Mon–Fri)</div>
+            </div>
+            <hr class="sep" />
+
+            <h3 class="h4" id="faq">FAQ</h3>
+            <details class="faq">
+              <summary>What is your return policy?</summary>
+              <div class="muted">Demo copy: returns within 7 days in original condition.</div>
+            </details>
+            <details class="faq">
+              <summary>How is shipping calculated?</summary>
+              <div class="muted">Demo copy: free over $50, otherwise $5.99.</div>
+            </details>
+            <details class="faq">
+              <summary>Do you support online payments?</summary>
+              <div class="muted">This template is UI-only. Integrate a payment provider later.</div>
+            </details>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom">
+        <div class="muted">© 2026 IVS Commerce.</div>
+      </div>
+    </footer>
+  </body>
+</html>
+

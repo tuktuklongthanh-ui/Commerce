@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IVS Commerce - Fast shopping, smooth checkout</title>
+    <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="index.html" aria-label="IVS Commerce">
+          <img class="brand-logo" src="images/logo/logo.svg" alt="" />
+          <span class="brand-name">IVS Commerce</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link active" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Products</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link" href="account.html">Account</a>
+          <a class="nav-link cart-link" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div class="container nav-mobile" data-nav-mobile>
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="account.html">Account</a>
+        <a class="nav-link cart-link" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Shop faster. Pick smarter. Check out with ease.</h1>
+            <p class="muted">
+              A lightweight U.S.-market ecommerce starter: product catalog, cart, and a simple checkout flow — built
+              with plain HTML/CSS/JS.
+            </p>
+            <div class="hero-cta">
+              <a class="btn primary" href="products.html">Browse products</a>
+              <a class="btn ghost" href="#featured">Featured picks</a>
+            </div>
+
+            <div class="hero-metrics" aria-label="Store highlights">
+              <div class="metric">
+                <div class="metric-value">2–3 days</div>
+                <div class="metric-label">Standard shipping</div>
+              </div>
+              <div class="metric">
+                <div class="metric-value">Free</div>
+                <div class="metric-label">over $50</div>
+              </div>
+              <div class="metric">
+                <div class="metric-value">Secure</div>
+                <div class="metric-label">demo checkout</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <img src="images/hero/hero.svg" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="container">
+          <div class="section-head">
+            <h2>Featured products</h2>
+            <p>Popular picks to kickstart your demo storefront.</p>
+          </div>
+          <div class="grid" data-featured-grid></div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container two-col">
+          <div class="card">
+            <h3>Clear catalog</h3>
+            <p class="muted">Filter by category, preview pricing, and show demo inventory.</p>
+          </div>
+          <div class="card">
+            <h3>Smooth cart</h3>
+            <p class="muted">Add/remove/update quantities, persisted with <code>localStorage</code>.</p>
+          </div>
+          <div class="card">
+            <h3>Simple checkout</h3>
+            <p class="muted">Basic order form and totals — easy to wire to a backend later.</p>
+          </div>
+          <div class="card">
+            <h3>Self-contained</h3>
+            <p class="muted">No third-party embeds; assets and product data live in this repo.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <img class="brand-logo" src="images/logo/logo.svg" alt="" />
+            <span class="brand-name">IVS Commerce</span>
+          </div>
+          <p class="muted">A static ecommerce template for demos and quick iterations.</p>
+        </div>
+        <div>
+          <div class="footer-title">Links</div>
+          <a class="footer-link" href="products.html">Products</a>
+          <a class="footer-link" href="cart.html">Cart</a>
+          <a class="footer-link" href="account.html">Account</a>
+        </div>
+        <div>
+          <div class="footer-title">Support</div>
+          <a class="footer-link" href="contact.html">Contact</a>
+          <a class="footer-link" href="contact.html#faq">FAQ</a>
+        </div>
+        <div>
+          <div class="footer-title">Info</div>
+          <div class="muted">Email: support@ivscommerce.local</div>
+          <div class="muted">Phone: (555) 010-0000</div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <div class="muted">© 2026 IVS Commerce. All rights reserved.</div>
+      </div>
+    </footer>
+  </body>
+</html>
+

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cart - IVS Commerce</title>
+    <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="index.html" aria-label="IVS Commerce">
+          <img class="brand-logo" src="images/logo/logo.svg" alt="" />
+          <span class="brand-name">IVS Commerce</span>
+        </a>
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Products</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link" href="account.html">Account</a>
+          <a class="nav-link cart-link active" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="container nav-mobile" data-nav-mobile>
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="account.html">Account</a>
+        <a class="nav-link cart-link active" href="cart.html">Cart <span class="cart-badge" data-cart-count>0</span></a>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="page-head">
+          <h1>Your cart</h1>
+          <p class="muted">Checkout creates a saved order for the signed-in account, including payment and return history.</p>
+        </div>
+
+        <div class="cart-layout">
+          <section class="cart-items" aria-label="Cart items" data-cart-items></section>
+
+          <aside class="cart-summary" aria-label="Order summary">
+            <div class="card">
+              <h2 class="h3">Summary</h2>
+              <div class="summary-row">
+                <span class="muted">Subtotal</span>
+                <span data-cart-subtotal>$0.00</span>
+              </div>
+              <div class="summary-row">
+                <span class="muted">Shipping</span>
+                <span data-cart-shipping>$0.00</span>
+              </div>
+              <div class="summary-row total">
+                <span>Total</span>
+                <span data-cart-total>$0.00</span>
+              </div>
+              <hr class="sep" />
+              <form class="checkout" data-checkout-form>
+                <div class="checkout-note" data-checkout-auth>
+                  Sign in from the account page to place an order.
+                </div>
+                <label class="field">
+                  <span class="field-label">Account email</span>
+                  <input name="email" type="email" autocomplete="email" readonly />
+                </label>
+                <label class="field">
+                  <span class="field-label">Full name</span>
+                  <input name="name" autocomplete="name" required />
+                </label>
+                <label class="field">
+                  <span class="field-label">Phone</span>
+                  <input name="phone" inputmode="tel" autocomplete="tel" required />
+                </label>
+                <label class="field">
+                  <span class="field-label">Shipping address</span>
+                  <input name="address" autocomplete="street-address" required />
+                </label>
+                <label class="field">
+                  <span class="field-label">Payment method</span>
+                  <select name="payment" required>
+                    <option value="card">Credit or debit card</option>
+                    <option value="paypal">PayPal</option>
+                    <option value="apple_pay">Apple Pay</option>
+                    <option value="cod">Cash on delivery</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field-label">Order note</span>
+                  <textarea name="notes" rows="3" placeholder="Optional delivery instructions"></textarea>
+                </label>
+                <button class="btn primary full" type="submit" data-place-order>Place order</button>
+                <div class="muted small">Orders are stored locally for the signed-in account only.</div>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom">
+        <div class="muted">© 2026 IVS Commerce.</div>
+      </div>
+    </footer>
+  </body>
+</html>
+

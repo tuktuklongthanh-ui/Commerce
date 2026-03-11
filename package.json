@@ -1,0 +1,9 @@
+{
+  "name": "ivs-commerce",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --preserve-symlinks-main scripts/dev.mjs",
+    "build": "node --preserve-symlinks-main scripts/build.mjs"
+  }
+}
